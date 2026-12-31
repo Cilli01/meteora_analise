@@ -54,7 +54,6 @@ As fontes dos dados estão disponíveis no repositório:
 2. Clique em **"Conectar"** no topo do Colab.
 3. Execute cada célula (Shift + Enter) para visualizar os resultados e gráficos.
 
-> 💡 Substitua o caminho acima se o nome do seu repositório for diferente.
 
 ---
 
@@ -63,7 +62,7 @@ As fontes dos dados estão disponíveis no repositório:
 1. Clone este repositório:
    ```bash
    git clone https://github.com/Cilli01/meteora_analise.git
-   cd meteora-analise
+   cd meteora_analise
    ```
 2. Instale as dependências:
    ```bash
@@ -101,6 +100,6 @@ As fontes dos dados estão disponíveis no repositório:
 **Caio César**  
 💼 Data Science & Business Intelligence  
 📧 [caiocesarccs01@gmail.com]  
-🔗 [LinkedIn](www.linkedin.com/in/caio-cesar-ccs)
+🔗 [LinkedIn](https://www.linkedin.com/in/caio-cesar-ccs/)
 
 
